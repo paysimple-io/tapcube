@@ -20,7 +20,7 @@ Related shapes: `Contact` owns pledges, credit blocks, UIDs and saved payment me
 **Cursor IDE, local:**
 
 ```bash
-git clone <this repository> ~/.cursor/plugins/local/tapcube
+git clone https://github.com/paysimple-io/tapcube ~/.cursor/plugins/local/tapcube
 ```
 
 Or copy this folder to `~/.cursor/plugins/local/tapcube`.
