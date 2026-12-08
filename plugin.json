@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tapcube",
+  "version": "0.2.0",
+  "description": "Cube (Tapcube) card payments: read transactions, contacts, pledges, campaigns and devices, plus clearly-labelled write tools (payments, contacts, credits, pledges, devices).",
+  "author": { "name": "Luzy Brody" },
+  "homepage": "https://tapcube.co/api-docs",
+  "keywords": ["payments", "cube", "tapcube", "pos", "mcp"]
+}
